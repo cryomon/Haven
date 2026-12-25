@@ -1,0 +1,12 @@
+{
+  "host": "community.haven-app.com",
+  "state": "ok",
+  "code": "online",
+  "message": "The community server is online.",
+  "since": "2026-12-25T00:20:58.341Z",
+  "checkedAt": "2026-12-25T03:26:53.805Z",
+  "certificateExpires": "2027-02-20T06:54:00.000Z",
+  "certificateIssuer": "Let's Encrypt",
+  "streak": 2,
+  "alerted": "online"
+}
